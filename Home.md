@@ -1,7 +1,7 @@
 Welcome to the axyl-iso wiki!
 
 <a id="post"></a>
-## ![image](https://user-images.githubusercontent.com/7243001/184553743-7e9051bb-fbee-4c20-9646-3f49759ab910.png) Post-Install Guide/  General Tools Overview
+## ![image](https://user-images.githubusercontent.com/7243001/184553743-7e9051bb-fbee-4c20-9646-3f49759ab910.png) Post-Install Guide ||  General Tools Overview
 
 A list of packages can be found in the `archiso` directory. Look for a `packages.x86_64` file, for a comprehensive list.
 Or just [click here](https://github.com/axyl-os/axyl-iso/blob/master/archiso/packages.x86_64)
@@ -85,7 +85,7 @@ Here's a brief overview of the main (30ish) tools with relevent Arch Linux Wiki 
 8. spectrwm = Directory `~/.config/spectrwm/` has an `autostart.sh`
 ***
 ***
-## Common Frustrations/ Recommendations Post-Install
+## Common Frustrations || Recommendations 
 1. One should take a glance at the `~/.zshrc` and `~/.zshrc-personal` files for some aliases that may be unexpected defaults.
   --For example, `rm` gets aliased to `rm -i` rather than `rm -I`. A few `devour` aliases can be found as well.
   --If you are unfamiliar with `~/.zshrc-personal` as a convention, I believe it started with [arcolinux](https://arcolinux.com/) as a way to ensure certain aliases remain untouched across different environments. Will correct if wrong.
