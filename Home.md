@@ -11,7 +11,7 @@ Or just [click here](https://github.com/axyl-os/axyl-iso/blob/master/archiso/pac
 | Program        | Function        | Source        | Wiki        | Notes |
 |:----------------|:---------------:|--------------:|------------:|-----------:|
 | **Alacritty** | GPU-accelerated terminal emulator [Features](https://github.com/alacritty/alacritty/blob/master/docs/features.md) | [AUR-git](https://aur.archlinux.org/packages/alacritty-git) [GitHub](https://github.com/alacritty/alacritty) [Website](https://alacritty.org) | [Arch Wiki](https://wiki.archlinux.org/title/Alacritty) |  - Config should be found in same directory as window manager's `.config` folder(i.e. `~/.config/i3/alacritty`). - Does not come as default due to compatibility/stability issues.
-
+| **ani-cli** | Browse/Play anime via cli |  [AUR](https://aur.archlinux.org/packages/ani-cli) [AUR-git](https://aur.archlinux.org/packages/ani-cli-git) |  [GitHub](https://github.com/pystardust/ani-cli) |
 
 
 
