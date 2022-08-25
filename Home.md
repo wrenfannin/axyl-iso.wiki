@@ -8,6 +8,11 @@ Or just [click here](https://github.com/axyl-os/axyl-iso/blob/master/archiso/pac
 
 <!---Arch Wiki, AUR-git, Feat, GitHub, .io, .org, .sh, Wikipedia, etc
 --->
+| Program        | Function        | Source        | Wiki        |
+|:----------------|:---------------:|--------------:|------------:|
+| **Alacritty** | GPU-accelerated terminal emulator [Feat](https://github.com/alacritty/alacritty/blob/master/docs/features.md) | [AUR-git](https://aur.archlinux.org/packages/alacritty-git) [GitHub](https://github.com/alacritty/alacritty) [.org](https://alacritty.org) | [Arch Wiki](https://wiki.archlinux.org/title/Alacritty) |
+
+
 Here's a brief overview of the main (30ish) tools with relevent Arch Linux Wiki links and other helpful info:
   1. Alacritty  = GPU-accelerated Terminal Emulator [Arch Wiki](https://wiki.archlinux.org/title/Alacritty) | [AUR-git](https://aur.archlinux.org/packages/alacritty-git) | [Feat](https://github.com/alacritty/alacritty/blob/master/docs/features.md) | [GitHub](https://github.com/alacritty/alacritty) | [.org](https://alacritty.org)
    - Config should be found in same directory as window manager's `.config` folder(i.e. `~/.config/i3/alacritty`).
