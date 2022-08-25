@@ -9,9 +9,8 @@ Or just [click here](https://github.com/axyl-os/axyl-iso/blob/master/archiso/pac
 <!---Arch Wiki, AUR-git, Feat, GitHub, .io, .org, .sh, Wikipedia, etc
 --->
 | Program        | Function        | Source        | Wiki        | Notes |
-|:----------------|:---------------:|--------------:|------------:|------:|
-| **Alacritty** | GPU-accelerated terminal emulator [Features](https://github.com/alacritty/alacritty/blob/master/docs/features.md) | [AUR-git](https://aur.archlinux.org/packages/alacritty-git) [GitHub](https://github.com/alacritty/alacritty) [.org](https://alacritty.org) | [Arch Wiki](https://wiki.archlinux.org/title/Alacritty) |  - Config should be found in same directory as window manager's `.config` folder(i.e. `~/.config/i3/alacritty`).
-   - Does not come as default due to compatibility/stability issues.
+|:----------------|:---------------:|--------------:|------------:|-----------:|
+| **Alacritty** | GPU-accelerated terminal emulator [Features](https://github.com/alacritty/alacritty/blob/master/docs/features.md) | [AUR-git](https://aur.archlinux.org/packages/alacritty-git) [GitHub](https://github.com/alacritty/alacritty) [.org](https://alacritty.org) | [Arch Wiki](https://wiki.archlinux.org/title/Alacritty) |  - Config should be found in same directory as window manager's `.config` folder(i.e. `~/.config/i3/alacritty`). - Does not come as default due to compatibility/stability issues.
 
 
 
